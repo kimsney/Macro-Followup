@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T02:07:40+09:00",
+  "generated_at": "2026-11-30T08:17:44+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -49,13 +49,13 @@
       "rates": {
         "us10y": {
           "value": 4.936,
-          "prev_close": 4.848,
+          "prev_close": 4.934,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US10Y"
         },
         "us2y": {
           "value": 4.71,
-          "prev_close": 4.635,
+          "prev_close": 4.704,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US2Y"
         },
@@ -63,18 +63,18 @@
         "status": "ok"
       },
       "dxy": {
-        "price": 104.035,
+        "price": 104.003,
         "prev_close": 104.01000213623047,
-        "change": 0.025,
-        "pct_change": 0.024,
+        "change": -0.007,
+        "pct_change": -0.0067,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
         "price": 83.08,
-        "prev_close": 83.68000030517578,
-        "change": -0.6,
-        "pct_change": -0.717,
+        "prev_close": 83.08000183105469,
+        "change": -0.0,
+        "pct_change": -0.0,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261130&sosok="
       },
       "usdkrw": {
-        "price": 1333.0,
+        "price": 1333.02,
         "prev_close": 1343.530029296875,
-        "change": -10.53,
-        "pct_change": -0.7838,
+        "change": -10.51,
+        "pct_change": -0.7823,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
