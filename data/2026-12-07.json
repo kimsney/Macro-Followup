@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:10:41+09:00",
+  "generated_at": "2026-12-07T11:00:36+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -48,50 +48,50 @@
       },
       "rates": {
         "us10y": {
-          "value": 5.016,
-          "prev_close": 5.076,
+          "value": 5.034,
+          "prev_close": 5.022,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US10Y"
         },
         "us2y": {
-          "value": 4.806,
-          "prev_close": 4.862,
+          "value": 4.815,
+          "prev_close": 4.806,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US2Y"
         },
-        "spread": 0.21,
+        "spread": 0.219,
         "status": "ok"
       },
       "dxy": {
-        "price": 104.945,
+        "price": 104.99,
         "prev_close": 104.9000015258789,
-        "change": 0.045,
-        "pct_change": 0.0429,
+        "change": 0.09,
+        "pct_change": 0.0858,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
-        "price": 83.15,
-        "prev_close": 84.36000061035156,
-        "change": -1.21,
-        "pct_change": -1.4343,
+        "price": 83.91,
+        "prev_close": 83.1500015258789,
+        "change": 0.76,
+        "pct_change": 0.914,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
       "domestic_indices": {
         "kospi": {
-          "price": 5241.55,
-          "prev_close": 5518.27001953125,
-          "change": -276.72,
-          "pct_change": -5.0146,
+          "price": 5256.8,
+          "prev_close": 5241.5498046875,
+          "change": 15.2502,
+          "pct_change": 0.2909,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI"
         },
         "kosdaq": {
-          "price": 711.39,
-          "prev_close": 756.1300048828125,
-          "change": -44.74,
-          "pct_change": -5.917,
+          "price": 713.91,
+          "prev_close": 711.3900146484375,
+          "change": 2.52,
+          "pct_change": 0.3542,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSDAQ"
         }
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261207&sosok="
       },
       "usdkrw": {
-        "price": 1318.08,
+        "price": 1314.08,
         "prev_close": 1316.3900146484375,
-        "change": 1.69,
-        "pct_change": 0.1284,
+        "change": -2.31,
+        "pct_change": -0.1755,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
