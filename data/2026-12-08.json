@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:48:54+09:00",
+  "generated_at": "2026-12-08T21:58:52+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -29,9 +29,9 @@
           "source": "https://www.cnbc.com/quotes/.IXIC"
         },
         "russell2000": {
-          "price": 2725.2556,
+          "price": 2725.256,
           "prev_close": 2772.909912109375,
-          "change": -47.6543,
+          "change": -47.6539,
           "pct_change": -1.7186,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.RUT"
@@ -48,50 +48,50 @@
       },
       "rates": {
         "us10y": {
-          "value": 4.979,
+          "value": 5.016,
           "prev_close": 5.004,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US10Y"
         },
         "us2y": {
-          "value": 4.777,
+          "value": 4.817,
           "prev_close": 4.796,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US2Y"
         },
-        "spread": 0.202,
+        "spread": 0.199,
         "status": "ok"
       },
       "dxy": {
-        "price": 104.615,
-        "prev_close": 104.9000015258789,
-        "change": -0.285,
-        "pct_change": -0.2717,
+        "price": 104.887,
+        "prev_close": 104.63999938964844,
+        "change": 0.247,
+        "pct_change": 0.236,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
-        "price": 81.06,
-        "prev_close": 83.1500015258789,
-        "change": -2.09,
-        "pct_change": -2.5135,
+        "price": 82.45,
+        "prev_close": 81.58999633789062,
+        "change": 0.86,
+        "pct_change": 1.0541,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
       "domestic_indices": {
         "kospi": {
-          "price": 5192.94,
-          "prev_close": 5241.5498046875,
-          "change": -48.6098,
-          "pct_change": -0.9274,
+          "price": 5328.41,
+          "prev_close": 5223.93994140625,
+          "change": 104.4701,
+          "pct_change": 1.9998,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI"
         },
         "kosdaq": {
-          "price": 697.55,
-          "prev_close": 711.3900146484375,
-          "change": -13.84,
-          "pct_change": -1.9455,
+          "price": 729.53,
+          "prev_close": 707.27001953125,
+          "change": 22.26,
+          "pct_change": 3.1473,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSDAQ"
         }
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261208&sosok="
       },
       "usdkrw": {
-        "price": 1313.87,
+        "price": 1318.82,
         "prev_close": 1315.9100341796875,
-        "change": -2.04,
-        "pct_change": -0.155,
+        "change": 2.91,
+        "pct_change": 0.2211,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
@@ -130,7 +130,7 @@
       }
     },
     "vix": {
-      "value": 23.26,
+      "value": 22.21,
       "elevated": true,
       "source": "https://www.cnbc.com/quotes/.VIX",
       "analysis": {
@@ -294,9 +294,9 @@
       }
     },
     "fear_greed": {
-      "score": 32.0,
+      "score": 31.9,
       "rating": "fear",
-      "timestamp": "2026-12-07T23:59:50+00:00",
+      "timestamp": "2026-12-08T12:39:17+00:00",
       "status": "ok",
       "source": "https://edition.cnn.com/markets/fear-and-greed",
       "analysis": {
