@@ -1,38 +1,38 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:00:01+09:00",
+  "generated_at": "2026-12-18T09:25:23+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
         "dow": {
-          "price": 48896.19,
+          "price": 48973.79,
           "prev_close": 47916.421875,
-          "change": 979.7681,
-          "pct_change": 2.0447,
+          "change": 1057.3681,
+          "pct_change": 2.2067,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.DJI"
         },
         "sp500": {
-          "price": 7182.39,
+          "price": 7196.6,
           "prev_close": 6974.080078125,
-          "change": 208.3099,
-          "pct_change": 2.9869,
+          "change": 222.5199,
+          "pct_change": 3.1907,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.SPX"
         },
         "nasdaq": {
-          "price": 24364.912,
+          "price": 24420.176,
           "prev_close": 23448.5,
-          "change": 916.412,
-          "pct_change": 3.9082,
+          "change": 971.676,
+          "pct_change": 4.1439,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.IXIC"
         },
         "russell2000": {
-          "price": 2665.139,
+          "price": 2667.863,
           "prev_close": 2606.77001953125,
-          "change": 58.369,
-          "pct_change": 2.2391,
+          "change": 61.093,
+          "pct_change": 2.3436,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.RUT"
         }
@@ -48,14 +48,14 @@
       },
       "rates": {
         "us10y": {
-          "value": 4.991,
-          "prev_close": 4.895,
+          "value": 4.987,
+          "prev_close": 4.971,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US10Y"
         },
         "us2y": {
-          "value": 4.813,
-          "prev_close": 4.713,
+          "value": 4.809,
+          "prev_close": 4.791,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/US2Y"
         },
@@ -63,35 +63,35 @@
         "status": "ok"
       },
       "dxy": {
-        "price": 106.014,
+        "price": 106.031,
         "prev_close": 106.62000274658203,
-        "change": -0.606,
-        "pct_change": -0.5684,
+        "change": -0.589,
+        "pct_change": -0.5524,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
-        "price": 80.56,
+        "price": 80.55,
         "prev_close": 78.33999633789062,
-        "change": 2.22,
-        "pct_change": 2.8338,
+        "change": 2.21,
+        "pct_change": 2.821,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
       "domestic_indices": {
         "kospi": {
-          "price": 5153.66,
+          "price": 5133.93,
           "prev_close": 5039.68994140625,
-          "change": 113.9701,
-          "pct_change": 2.2615,
+          "change": 94.2401,
+          "pct_change": 1.87,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI"
         },
         "kosdaq": {
-          "price": 743.46,
+          "price": 742.2,
           "prev_close": 732.52001953125,
-          "change": 10.94,
-          "pct_change": 1.4935,
+          "change": 9.68,
+          "pct_change": 1.3215,
           "status": "ok",
           "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSDAQ"
         }
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261218&sosok="
       },
       "usdkrw": {
-        "price": 1339.32,
-        "prev_close": 1340.8900146484375,
-        "change": -1.57,
-        "pct_change": -0.1171,
+        "price": 1336.78,
+        "prev_close": 1353.199951171875,
+        "change": -16.42,
+        "pct_change": -1.2134,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
@@ -130,7 +130,7 @@
       }
     },
     "vix": {
-      "value": 20.28,
+      "value": 20.38,
       "elevated": true,
       "source": "https://www.cnbc.com/quotes/.VIX",
       "analysis": {
@@ -140,100 +140,100 @@
     "sector_flow": {
       "global_sector_etfs": {
         "XLK": {
-          "price": 165.365,
+          "price": 165.48,
           "prev_close": 156.5399932861328,
-          "change": 8.825,
-          "pct_change": 5.6375,
+          "change": 8.94,
+          "pct_change": 5.711,
           "status": "ok",
           "name_kr": "기술",
           "source": "https://finance.yahoo.com/quote/XLK"
         },
         "XLF": {
-          "price": 54.175,
+          "price": 54.25,
           "prev_close": 53.16999816894531,
-          "change": 1.005,
-          "pct_change": 1.8902,
+          "change": 1.08,
+          "pct_change": 2.0312,
           "status": "ok",
           "name_kr": "금융",
           "source": "https://finance.yahoo.com/quote/XLF"
         },
         "XLE": {
-          "price": 58.61,
+          "price": 58.69,
           "prev_close": 57.189998626708984,
-          "change": 1.42,
-          "pct_change": 2.483,
+          "change": 1.5,
+          "pct_change": 2.6228,
           "status": "ok",
           "name_kr": "에너지",
           "source": "https://finance.yahoo.com/quote/XLE"
         },
         "XLV": {
-          "price": 177.71,
+          "price": 177.8,
           "prev_close": 176.33999633789062,
-          "change": 1.37,
-          "pct_change": 0.7769,
+          "change": 1.46,
+          "pct_change": 0.8279,
           "status": "ok",
           "name_kr": "헬스케어",
           "source": "https://finance.yahoo.com/quote/XLV"
         },
         "XLY": {
-          "price": 115.255,
+          "price": 115.36,
           "prev_close": 113.33000183105469,
-          "change": 1.925,
-          "pct_change": 1.6986,
+          "change": 2.03,
+          "pct_change": 1.7912,
           "status": "ok",
           "name_kr": "임의소비재",
           "source": "https://finance.yahoo.com/quote/XLY"
         },
         "XLP": {
-          "price": 87.985,
+          "price": 88.02,
           "prev_close": 87.72000122070312,
-          "change": 0.265,
-          "pct_change": 0.3021,
+          "change": 0.3,
+          "pct_change": 0.342,
           "status": "ok",
           "name_kr": "필수소비재",
           "source": "https://finance.yahoo.com/quote/XLP"
         },
         "XLI": {
-          "price": 163.54,
+          "price": 163.64,
           "prev_close": 160.1199951171875,
-          "change": 3.42,
-          "pct_change": 2.1359,
+          "change": 3.52,
+          "pct_change": 2.1984,
           "status": "ok",
           "name_kr": "산업재",
           "source": "https://finance.yahoo.com/quote/XLI"
         },
         "XLB": {
-          "price": 48.45,
+          "price": 48.47,
           "prev_close": 47.939998626708984,
-          "change": 0.51,
-          "pct_change": 1.0638,
+          "change": 0.53,
+          "pct_change": 1.1055,
           "status": "ok",
           "name_kr": "소재",
           "source": "https://finance.yahoo.com/quote/XLB"
         },
         "XLU": {
-          "price": 42.69,
+          "price": 42.72,
           "prev_close": 41.959999084472656,
-          "change": 0.73,
-          "pct_change": 1.7398,
+          "change": 0.76,
+          "pct_change": 1.8112,
           "status": "ok",
           "name_kr": "유틸리티",
           "source": "https://finance.yahoo.com/quote/XLU"
         },
         "XLRE": {
-          "price": 44.19,
+          "price": 44.21,
           "prev_close": 43.7599983215332,
-          "change": 0.43,
-          "pct_change": 0.9826,
+          "change": 0.45,
+          "pct_change": 1.0283,
           "status": "ok",
           "name_kr": "부동산",
           "source": "https://finance.yahoo.com/quote/XLRE"
         },
         "XLC": {
-          "price": 111.075,
+          "price": 111.12,
           "prev_close": 108.80000305175781,
-          "change": 2.275,
-          "pct_change": 2.091,
+          "change": 2.32,
+          "pct_change": 2.1324,
           "status": "ok",
           "name_kr": "커뮤니케이션",
           "source": "https://finance.yahoo.com/quote/XLC"
@@ -294,9 +294,9 @@
       }
     },
     "fear_greed": {
-      "score": 31.7,
+      "score": 32.0,
       "rating": "fear",
-      "timestamp": "2026-12-17T20:59:03+00:00",
+      "timestamp": "2026-12-17T23:59:52+00:00",
       "status": "ok",
       "source": "https://edition.cnn.com/markets/fear-and-greed",
       "analysis": {
