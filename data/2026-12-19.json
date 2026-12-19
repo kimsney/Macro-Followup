@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:05:22+09:00",
+  "generated_at": "2026-12-19T15:49:59+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -29,9 +29,9 @@
           "source": "https://www.cnbc.com/quotes/.IXIC"
         },
         "russell2000": {
-          "price": 2687.1677,
+          "price": 2687.168,
           "prev_close": 2667.860107421875,
-          "change": 19.3076,
+          "change": 19.3079,
           "pct_change": 0.7237,
           "status": "ok",
           "source": "https://www.cnbc.com/quotes/.RUT"
@@ -71,10 +71,10 @@
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
-        "price": 81.05,
+        "price": 80.69,
         "prev_close": 81.51000213623047,
-        "change": -0.46,
-        "pct_change": -0.5643,
+        "change": -0.82,
+        "pct_change": -1.006,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261219&sosok="
       },
       "usdkrw": {
-        "price": 1344.02,
+        "price": 1347.0,
         "prev_close": 1338.800048828125,
-        "change": 5.22,
-        "pct_change": 0.3899,
+        "change": 8.2,
+        "pct_change": 0.6125,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
