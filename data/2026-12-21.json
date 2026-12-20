@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:00:23+09:00",
+  "generated_at": "2026-12-21T04:57:42+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -105,10 +105,10 @@
         "source": "https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261221&sosok="
       },
       "usdkrw": {
-        "price": 1347.0,
+        "price": 1344.36,
         "prev_close": 1338.800048828125,
-        "change": 8.2,
-        "pct_change": 0.6125,
+        "change": 5.56,
+        "pct_change": 0.4153,
         "status": "ok",
         "source": "https://finance.naver.com/marketindex/"
       },
