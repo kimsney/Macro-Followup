@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T05:16:49+09:00",
+  "generated_at": "2026-12-27T08:54:58+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -63,18 +63,18 @@
         "status": "ok"
       },
       "dxy": {
-        "price": 106.064,
+        "price": 106.124,
         "prev_close": 106.37000274658203,
-        "change": -0.306,
-        "pct_change": -0.2877,
+        "change": -0.246,
+        "pct_change": -0.2313,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
       "wti": {
-        "price": 80.93,
+        "price": 80.63,
         "prev_close": 81.29000091552734,
-        "change": -0.36,
-        "pct_change": -0.4429,
+        "change": -0.66,
+        "pct_change": -0.8119,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/@CL.1"
       },
