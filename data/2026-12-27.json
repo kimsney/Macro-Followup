@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T08:54:58+09:00",
+  "generated_at": "2026-12-27T14:05:56+09:00",
   "sections": {
     "market_structure": {
       "global_indices": {
@@ -64,9 +64,9 @@
       },
       "dxy": {
         "price": 106.124,
-        "prev_close": 106.37000274658203,
-        "change": -0.246,
-        "pct_change": -0.2313,
+        "prev_close": 106.05999755859375,
+        "change": 0.064,
+        "pct_change": 0.0603,
         "status": "ok",
         "source": "https://www.cnbc.com/quotes/.DXY"
       },
